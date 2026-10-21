@@ -5,15 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Gowthaman R — Full-Stack & AI Engineer</title>
 <meta name="description" content="Portfolio of Gowthaman R, an Associate Software Engineer building enterprise SaaS backends, full-stack features, AI-powered workflows, production automation, and document-processing systems with Java, Spring Boot, React and MCP-based tooling." />
-<meta name="theme-color" 
-content="#090B10" />
+<meta name="theme-color" content="#090B10" />
 <meta property="og:title" content="Gowthaman R — Full-Stack & AI Engineer" />
 <meta property="og:description" content="Backend, full-stack and AI/LLM engineering — production automation, document comparison, RAG pipelines, MCP servers and tool-calling agents for enterprise SaaS." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts
-.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 <style>
   /* ============ Tokens ============ */
   :root{
@@ -38,8 +36,7 @@ content="#090B10" />
     --radius-lg:22px;
     --font-display:'Space Grotesk','Segoe UI',system-ui,sans-serif;
     --font-body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;
-    --font-mono:'IBM Plex 
-Mono','SFMono-Regular',Menlo,Consolas,monospace;
+    --font-mono:'IBM Plex Mono','SFMono-Regular',Menlo,Consolas,monospace;
     --max-width:1180px;
     --ease:cubic-bezier(.22,.9,.3,1);
     --t-fast:160ms;
@@ -62,8 +59,7 @@ Mono','SFMono-Regular',Menlo,Consolas,monospace;
   input,textarea{font:inherit;color:inherit;}
 
   .skip-link{
-    position:absolute;left:1rem;top:-60px;background:var(--amber);color:
-#16130A;
+    position:absolute;left:1rem;top:-60px;background:var(--amber);color:#16130A;
     padding:.6rem 1rem;border-radius:var(--radius-sm);font-weight:600;z-index:200;
     transition:top var(--t-fast) var(--ease);
   }
@@ -92,8 +88,7 @@ Mono','SFMono-Regular',Menlo,Consolas,monospace;
 
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
-    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !
-important;}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
     .reveal{opacity:1;transform:none;}
   }
 
@@ -101,8 +96,7 @@ important;}
   .btn{
     display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;
     border-radius:var(--radius-sm);font-weight:600;font-size:.9375rem;
-    border:1px solid transparent;transition:transform var(--t-fast) var(--ease),background var(--t-fast),border-color var(--t-fast),color var(--t-fast),box-shadow 
-var(--t-fast);
+    border:1px solid transparent;transition:transform var(--t-fast) var(--ease),background var(--t-fast),border-color var(--t-fast),color var(--t-fast),box-shadow var(--t-fast);
     white-space:nowrap;
   }
   .btn:hover{transform:translateY(-2px);}
@@ -111,8 +105,7 @@ var(--t-fast);
   .btn-outline{border-color:var(--border);color:var(--text-primary);background:rgba(255,255,255,.02);}
   .btn-outline:hover{border-color:var(--teal);color:var(--teal);}
   .btn-ghost{color:var(--text-secondary);padding-left:.25rem;padding-right:.25rem;}
-  .btn-ghost:hover{color:var(--text-p
-rimary);}
+  .btn-ghost:hover{color:var(--text-primary);}
   .icon{width:16px;height:16px;flex-shrink:0;}
 
   .chip{
@@ -128,8 +121,7 @@ rimary);}
   .hoverable{transition:transform var(--t-fast) var(--ease),border-color var(--t-fast),box-shadow var(--t-fast);}
   .hoverable:hover{transform:translateY(-4px);border-color:rgba(239,183,88,.35);box-shadow:0 16px 40px -20px rgba(0,0,0,.6);}
 
-  /* ============ Navbar 
-============ */
+  /* ============ Navbar ============ */
   .navbar{
     position:fixed;top:0;left:0;right:0;z-index:100;
     border-bottom:1px solid transparent;
@@ -157,16 +149,14 @@ rimary);}
   .nav-link:hover{color:var(--text-primary);}
   .nav-link.active{color:var(--text-primary);}
   .nav-link.active::after{width:100%;}
-  .nav-github{display:flex;align-items:center;gap:.4rem;fo
-nt-size:.85rem;color:var(--text-secondary);border:1px solid var(--border);padding:.5rem .9rem;border-radius:var(--radius-sm);transition:border-color var(--t-fast),color var(--t-fast);}
+  .nav-github{display:flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--text-secondary);border:1px solid var(--border);padding:.5rem .9rem;border-radius:var(--radius-sm);transition:border-color var(--t-fast),color var(--t-fast);}
   .nav-github:hover{border-color:var(--teal);color:var(--teal);}
   .nav-toggle{display:none;width:36px;height:36px;position:relative;flex-shrink:0;}
   .nav-toggle span{
     position:absolute;left:6px;right:6px;height:2px;background:var(--text-primary);
     transition:transform var(--t-fast) var(--ease),opacity var(--t-fast);
   }
-  .nav-toggle span:nth-child(1)
-{top:12px;}
+  .nav-toggle span:nth-child(1){top:12px;}
   .nav-toggle span:nth-child(2){top:18px;}
   .nav-toggle span:nth-child(3){top:24px;}
   .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
@@ -209,8 +199,7 @@ nt-size:.85rem;color:var(--text-secondary);border:1px solid var(--border);paddin
   .hero-inner{position:relative;z-index:1;max-width:var(--max-width);margin:0 auto;padding:0 1.5rem;width:100%;}
   .hero-top{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1.75rem;}
   .hero-badge{
-    display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 
-1rem;border-radius:999px;
+    display:inline-flex;align-items:center;gap:.55rem;padding:.5rem 1rem;border-radius:999px;
     border:1px solid var(--border);background:rgba(255,255,255,.02);
     font-family:var(--font-mono);font-size:.8125rem;color:var(--text-secondary);
   }
@@ -227,8 +216,7 @@ nt-size:.85rem;color:var(--text-secondary);border:1px solid var(--border);paddin
     font-family:var(--font-display);font-weight:500;color:var(--amber);
     font-size:clamp(1.15rem,2.2vw,1.6rem);margin-bottom:1.1rem;
   }
-  .hero-text{color:var(--text-secondary);font-size:1.0625rem;max-width:
-46ch;margin-bottom:2rem;}
+  .hero-text{color:var(--text-secondary);font-size:1.0625rem;max-width:46ch;margin-bottom:2rem;}
   .hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;align-items:center;}
 
   .hero-terminal{
@@ -242,8 +230,7 @@ nt-size:.85rem;color:var(--text-secondary);border:1px solid var(--border);paddin
   .hero-terminal-body .hp{color:var(--teal);}
   .hero-terminal-body .ha{color:var(--text-secondary);}
   .hero-terminal-body .line{margin-bottom:.65rem;white-space:pre-wrap;word-break:break-word;}
-  .hero-cursor{display:inline-block;width:7px;height:1.05em;background:var(--amber);vertical-align:text-bottom;animation:blink 1s step-end 
-infinite;}
+  .hero-cursor{display:inline-block;width:7px;height:1.05em;background:var(--amber);vertical-align:text-bottom;animation:blink 1s step-end infinite;}
   @keyframes blink{50%{opacity:0;}}
 
   @media (max-width:900px){
@@ -276,8 +263,7 @@ infinite;}
   .metric-number{font-family:var(--font-display);font-size:2.4rem;font-weight:700;color:var(--text-primary);}
   .metric-badge{
     align-self:flex-start;font-family:var(--font-mono);font-size:.72rem;color:var(--amber);
-    background:var(--amber-soft);padding:.28rem 
-.6rem;border-radius:999px;
+    background:var(--amber-soft);padding:.28rem .6rem;border-radius:999px;
   }
   .metric-label{font-size:.875rem;color:var(--text-secondary);}
   .metric-label--heading{color:var(--text-primary);font-weight:600;font-size:.95rem;font-family:var(--font-display);}
@@ -285,8 +271,7 @@ infinite;}
   .metric-ai-list li{font-family:var(--font-mono);font-size:.76rem;color:var(--teal);background:var(--teal-soft);padding:.3rem .6rem;border-radius:6px;}
 
   @media (max-width:900px){
-    .metrics-grid{grid-t
-emplate-columns:1fr 1fr;}
+    .metrics-grid{grid-template-columns:1fr 1fr;}
     .metric-card--wide{grid-column:span 2;}
   }
   @media (max-width:540px){
@@ -306,16 +291,14 @@ emplate-columns:1fr 1fr;}
       <a class="nav-link" data-nav href="#experience">Experience</a>
       <a class="nav-link" data-nav href="#ai-engineering">AI Engineering</a>
       <a class="nav-link" data-nav href="#tech-stack">Tech Stack</a>
-      <a class="nav-link" data-nav 
-href="#projects">Projects</a>
+      <a class="nav-link" data-nav href="#projects">Projects</a>
       <a class="nav-link" data-nav href="#contact">Contact</a>
     </nav>
     <a class="nav-github" href="https://github.com/RGowthaman1612" target="_blank" rel="noopener noreferrer">
       GitHub
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
     </a>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" 
-aria-controls="navMobileMenu" aria-label="Toggle menu">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobileMenu" aria-label="Toggle menu">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -325,8 +308,7 @@ aria-controls="navMobileMenu" aria-label="Toggle menu">
   <a data-nav-mobile href="#about">About</a>
   <a data-nav-mobile href="#experience">Experience</a>
   <a data-nav-mobile href="#ai-engineering">AI Engineering</a>
-  <a data-nav-mobile 
-href="#tech-stack">Tech Stack</a>
+  <a data-nav-mobile href="#tech-stack">Tech Stack</a>
   <a data-nav-mobile href="#projects">Projects</a>
   <a data-nav-mobile href="#contact">Contact</a>
   <a data-nav-mobile href="https://github.com/RGowthaman1612" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -336,8 +318,7 @@ href="#tech-stack">Tech Stack</a>
 
   <section class="hero" id="home" aria-label="Introduction">
     <div class="hero-graph" aria-hidden="true">
-      <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid 
-slice">
+      <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
         <g class="graph-line">
           <line x1="80" y1="120" x2="200" y2="60"/>
           <line x1="200" y1="60" x2="340" y2="140"/>
@@ -347,8 +328,7 @@ slice">
           <line x1="340" y1="140" x2="300" y2="320"/>
           <line x1="140" y1="280" x2="300" y2="320"/>
           <line x1="140" y1="280" x2="90" y2="440"/>
-          <line x1="300" y1="320" 
-x2="260" y2="480"/>
+          <line x1="300" y1="320" x2="260" y2="480"/>
           <line x1="460" y1="260" x2="600" y2="320"/>
           <line x1="90" y1="440" x2="260" y2="480"/>
           <line x1="260" y1="480" x2="420" y2="440"/>
@@ -357,8 +337,7 @@ x2="260" y2="480"/>
           <line x1="600" y1="320" x2="700" y2="420"/>
         </g>
         <line class="graph-line graph-line--active" x1="340" y1="140" x2="480" y2="80"/>
-        <line class="graph-line graph-line--active" x1="300" 
-y1="320" x2="460" y2="260"/>
+        <line class="graph-line graph-line--active" x1="300" y1="320" x2="460" y2="260"/>
         <line class="graph-line graph-line--active" x1="460" y1="260" x2="600" y2="320"/>
         <circle class="graph-node" cx="80" cy="120" r="3.5"/>
         <circle class="graph-node" cx="200" cy="60" r="3.5"/>
@@ -372,8 +351,7 @@ y1="320" x2="460" y2="260"/>
         <circle class="graph-node" cx="600" cy="320" r="3.5"/>
         <circle class="graph-node" cx="90" cy="440" r="3.5"/>
         <circle class="graph-node" cx="260" cy="480" r="3.5"/>
-        <circle class="graph-node graph-node--pulse t" cx="420" cy="440" r="4" 
-style="animation-delay:2.2s"/>
+        <circle class="graph-node graph-node--pulse t" cx="420" cy="440" r="4" style="animation-delay:2.2s"/>
         <circle class="graph-node" cx="580" cy="470" r="3.5"/>
         <circle class="graph-node" cx="700" cy="420" r="3.5"/>
       </svg>
@@ -383,8 +361,7 @@ style="animation-delay:2.2s"/>
       <div class="hero-top">
         <span class="hero-badge"><span class="hero-badge-dot"></span>Associate Software Engineer @ Responsive</span>
         <span class="hero-location">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
-stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>
           Coimbatore, Tamil Nadu, India
         </span>
       </div>
@@ -393,8 +370,7 @@ stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9
         <div>
           <h1 class="hero-title">Gowthaman R</h1>
           <p class="hero-role">Full-Stack &amp; AI Engineer</p>
-          <p class="hero-text">Building 
-scalable backend systems, intuitive interfaces, and AI-powered enterprise workflows.</p>
+          <p class="hero-text">Building scalable backend systems, intuitive interfaces, and AI-powered enterprise workflows.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">View My Work</a>
             <a class="btn btn-outline" href="https://github.com/RGowthaman1612" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -429,8 +405,7 @@ scalable backend systems, intuitive interfaces, and AI-powered enterprise workfl
         </div>
         <div class="focus-grid stagger">
           <div class="card focus-card hoverable reveal" style="--i:0">
-            <p class="focus-card-title">Backend 
-engineering</p>
+            <p class="focus-card-title">Backend engineering</p>
             <p class="focus-card-text">Java and Spring Boot APIs across enterprise SaaS modules.</p>
           </div>
           <div class="card focus-card hoverable reveal" style="--i:1">
@@ -438,8 +413,7 @@ engineering</p>
             <p class="focus-card-text">React interfaces built and redesigned around real client feedback.</p>
           </div>
           <div class="card focus-card hoverable reveal" style="--i:2">
-            <p 
-class="focus-card-title">Enterprise SaaS</p>
+            <p class="focus-card-title">Enterprise SaaS</p>
             <p class="focus-card-text">Production features shipped inside large, integration-heavy modules.</p>
           </div>
           <div class="card focus-card hoverable reveal" style="--i:3">
@@ -466,23 +440,20 @@ class="focus-card-title">Enterprise SaaS</p>
         <div class="card metric-card hoverable reveal" style="--i:0">
           <div class="metric-transform">
             <span class="metric-before">30s</span>
-            <svg 
-class="metric-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <svg class="metric-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             <span class="metric-after">8s</span>
           </div>
           <span class="metric-badge">73% faster startup</span>
           <p class="metric-label">Framework startup / load time improvement</p>
         </div>
         <div class="card metric-card hoverable reveal" style="--i:1">
-          <div 
-class="metric-transform">
+          <div class="metric-transform">
             <span class="metric-before">25 hrs</span>
             <svg class="metric-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             <span class="metric-after">5 hrs</span>
           </div>
           <span class="metric-badge">80% reduction</span>
-          <p class="metric-label">MongoDB backup / restore runtime 
-improvement</p>
+          <p class="metric-label">MongoDB backup / restore runtime improvement</p>
         </div>
         <div class="card metric-card hoverable reveal" style="--i:2">
           <span class="metric-number" data-count-to="100" data-suffix="+">0+</span>
@@ -512,8 +483,7 @@ improvement</p>
   .timeline::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--border);}
   .timeline-item{position:relative;padding-bottom:2.75rem;}
   .timeline-item:last-child{padding-bottom:0;}
-  .timeline-marker{position:absolute;left:-2.2rem;top:.35rem;width:11px;height:11px;border-radius:50%;
-background:var(--bg);border:2px solid var(--amber);}
+  .timeline-marker{position:absolute;left:-2.2rem;top:.35rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--amber);}
   .timeline-content{padding:1.5rem 1.6rem;}
   .timeline-header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;margin-bottom:.9rem;}
   .timeline-role{font-family:var(--font-display);font-weight:600;font-size:1.15rem;}
@@ -548,8 +518,7 @@ background:var(--bg);border:2px solid var(--amber);}
     transform:translateX(-50%);opacity:0;
   }
   .flow-diagram.in-view .flow-connector .pulse-dot{animation:flowPulseV 2.6s ease-in-out infinite;}
-  @keyframes flowPulseV{0%{top:0;opacity:0;}15%
-{opacity:1;}85%{opacity:1;}100%{top:100%;opacity:0;}}
+  @keyframes flowPulseV{0%{top:0;opacity:0;}15%{opacity:1;}85%{opacity:1;}100%{top:100%;opacity:0;}}
   .flow-disclaimer{margin-top:1.75rem;font-size:.8125rem;color:var(--text-tertiary);font-style:italic;}
   @media (max-width:860px){ .flow-diagrams{grid-template-columns:1fr;} }
 </style>
@@ -558,8 +527,7 @@ background:var(--bg);border:2px solid var(--amber);}
     <div class="container">
       <div class="section-head reveal">
         <p class="section-eyebrow">03 — Career</p>
-        <h2 id="experience-
-heading">Experience</h2>
+        <h2 id="experience-heading">Experience</h2>
       </div>
 
       <div class="timeline">
@@ -569,44 +537,37 @@ heading">Experience</h2>
             <div class="timeline-header">
               <div>
                 <p class="timeline-role">Associate Software Engineer</p>
-                <p class="timeline-company">Responsive</
-p>
+                <p class="timeline-company">Responsive</p>
               </div>
               <span class="timeline-dates">Jul 2025 — Present</span>
             </div>
             <div class="chip-row timeline-tags">
               <span class="chip chip--sm">Java</span><span class="chip chip--sm">Spring Boot</span>
               <span class="chip chip--sm">React</span><span class="chip chip--sm">MongoDB</span>
-              <span class="chip chip--sm">JWT</span><span class="chip chip--sm">Docker</
-span>
+              <span class="chip chip--sm">JWT</span><span class="chip chip--sm">Docker</span>
               <span class="chip chip--sm">JUnit</span><span class="chip chip--sm">RAG</span>
               <span class="chip chip--sm">MCP</span><span class="chip chip--sm">Google ADK</span>
               <span class="chip chip--sm">AWS OpenSearch</span><span class="chip chip--sm">Jira Webhooks</span>
             </div>
             <ul class="timeline-bullets">
               <li>Engineered 100+ REST APIs using Java and Spring Boot across enterprise SaaS modules and integration workflows.</li>
-              <li>Built MCP server and AI 
-agent tool-calling integrations using Google ADK for context-aware enterprise workflow automation.</li>
+              <li>Built MCP server and AI agent tool-calling integrations using Google ADK for context-aware enterprise workflow automation.</li>
               <li>Implemented RAG pipelines using embedding-based retrieval to ground LLM responses in relevant source context.</li>
             </ul>
             <ul class="timeline-bullets timeline-extra" id="assocExtra">
               <li>Participated in 1,000+ pull request reviews and discussions, identifying optimization opportunities and improving code quality and maintainability.</li>
-              <li>Redesigned React UI components based on client 
-feedback to streamline workflows and improve usability.</li>
+              <li>Redesigned React UI components based on client feedback to streamline workflows and improve usability.</li>
               <li>Strengthened backend reliability using JWT authentication, Docker containerization, and JUnit test suites.</li>
               <li>Integrated AI token usage tracking for LLM calls into MongoDB for real-time usage monitoring and cost analysis.</li>
               <li>Engineered an HTML-based Excel preview feature that provides a read-only spreadsheet-editor-like experience directly in the browser.</li>
-              <li>Resolved security vulnerabilities by upgrading affected dependencies to patched 
-versions.</li>
+              <li>Resolved security vulnerabilities by upgrading affected dependencies to patched versions.</li>
               <li>Automated production bug triage by using AWS OpenSearch logs and scheduled Jira webhooks to create bug tickets, then integrating Cursor-assisted code analysis and fix generation to raise pull requests for human review.</li>
               <li>Implemented AI-powered filters for indexed content so relevant, filtered context is passed to the LLM for response generation; migrated existing indexed content and applied the workflow to newly indexed content.</li>
-              <li>Improved SMTP and batch job reliability with 
-database-backed status tracking and graceful shutdown, allowing the active record to finish before a server terminates.</li>
+              <li>Improved SMTP and batch job reliability with database-backed status tracking and graceful shutdown, allowing the active record to finish before a server terminates.</li>
               <li>Built a document comparison workflow for Word, Excel, and PDF files, detecting insertions, deletions, and replacements with asynchronous processing and memory-conscious handling of large documents.</li>
               <li>Implemented configurable IP-based access restrictions that can be enforced globally across requests or selectively on individual APIs.</li>
             </ul>
-            <button class="timeline-toggle" 
-data-toggle="assocExtra" aria-expanded="false" aria-controls="assocExtra">
+            <button class="timeline-toggle" data-toggle="assocExtra" aria-expanded="false" aria-controls="assocExtra">
               <span class="toggle-label">Show 11 more</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
             </button>
@@ -614,8 +575,7 @@ data-toggle="assocExtra" aria-expanded="false" aria-controls="assocExtra">
         </div>
 
         <div class="timeline-item reveal">
-          <span class="timeline-marker" style="border-color:var(--teal)"></
-span>
+          <span class="timeline-marker" style="border-color:var(--teal)"></span>
           <div class="card timeline-content">
             <div class="timeline-header">
               <div>
@@ -639,8 +599,7 @@ span>
             </ul>
             <button class="timeline-toggle" data-toggle="internExtra" aria-expanded="false" aria-controls="internExtra">
               <span class="toggle-label">Show 2 more</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
-stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
             </button>
           </div>
         </div>
@@ -660,8 +619,7 @@ stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
       </p>
       <div class="chip-row reveal">
         <span class="chip">RAG</span><span class="chip">Embedding Search</span><span class="chip">MCP Servers</span>
-        <span class="chip">Google ADK</span><span class="chip">AI Agents</span><span 
-class="chip">Tool Calling</span>
+        <span class="chip">Google ADK</span><span class="chip">AI Agents</span><span class="chip">Tool Calling</span>
         <span class="chip">Prompt Engineering</span><span class="chip">LLM Token Usage Tracking</span>
         <span class="chip">Voice-based AI Conversation</span><span class="chip">Natural-language UI Navigation</span>
       </div>
@@ -670,13 +628,11 @@ class="chip">Tool Calling</span>
         <div class="card flow-diagram reveal" data-flow>
           <p class="flow-title">Agent tool-calling flow</p>
           <div class="flow-steps">
-            <div class="flow-step"><span class="flow-step-dot"></span>User 
-Query</div>
+            <div class="flow-step"><span class="flow-step-dot"></span>User Query</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
             <div class="flow-step"><span class="flow-step-dot"></span>AI Agent</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
-            <div class="flow-step"><span 
-class="flow-step-dot"></span>Tool Calling / MCP</div>
+            <div class="flow-step"><span class="flow-step-dot"></span>Tool Calling / MCP</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
             <div class="flow-step"><span class="flow-step-dot"></span>Application</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
@@ -688,16 +644,14 @@ class="flow-step-dot"></span>Tool Calling / MCP</div>
           <p class="flow-title">Retrieval-augmented generation flow</p>
           <div class="flow-steps">
             <div class="flow-step"><span class="flow-step-dot" style="background:var(--amber)"></span>User Query</div>
-            <div class="flow-connector"><span class="pulse-dot"></span><svg 
-viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
+            <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
             <div class="flow-step"><span class="flow-step-dot" style="background:var(--amber)"></span>Embedding Search</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
             <div class="flow-step"><span class="flow-step-dot" style="background:var(--amber)"></span>Relevant Sources</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
             <div class="flow-step"><span class="flow-step-dot" style="background:var(--amber)"></span>LLM</div>
             <div class="flow-connector"><span class="pulse-dot"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v16M6 14l6 6 6-6"/></svg></div>
-            <div class="flow-step"><span 
-class="flow-step-dot" style="background:var(--amber)"></span>Grounded Response</div>
+            <div class="flow-step"><span class="flow-step-dot" style="background:var(--amber)"></span>Grounded Response</div>
           </div>
         </div>
       </div>
@@ -707,16 +661,14 @@ class="flow-step-dot" style="background:var(--amber)"></span>Grounded Response</
 
 <style>
   /* ============ Tech stack ============ */
-  .stack-groups{display:grid;grid-template-columns:1fr 1fr;gap:2.1rem 
-3rem;}
+  .stack-groups{display:grid;grid-template-columns:1fr 1fr;gap:2.1rem 3rem;}
   .stack-group-title{font-family:var(--font-mono);font-size:.78rem;color:var(--text-tertiary);margin-bottom:.8rem;}
   @media (max-width:700px){ .stack-groups{grid-template-columns:1fr;} }
 
   /* ============ Projects ============ */
   .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
   .project-card{padding:1.75rem 1.5rem;display:flex;flex-direction:column;gap:1rem;}
-  .project-card-name{font-family:var(--font-display);font-weight:600;fon
-t-size:1.15rem;}
+  .project-card-name{font-family:var(--font-display);font-weight:600;font-size:1.15rem;}
   .project-card-desc{color:var(--text-secondary);font-size:.9rem;line-height:1.6;}
   .project-card-contribution{font-size:.82rem;color:var(--teal);font-family:var(--font-mono);border-top:1px solid var(--border);padding-top:.85rem;}
   @media (max-width:900px){ .projects-grid{grid-template-columns:1fr;} }
@@ -729,24 +681,21 @@ t-size:1.15rem;}
   .console-body{display:grid;grid-template-columns:170px 1fr;min-height:280px;}
   .console-commands{border-right:1px solid var(--border);padding:1rem;display:flex;flex-direction:column;gap:.35rem;}
   .console-command-btn{
-    text-align:left;padding:.55rem 
-.7rem;border-radius:6px;font-family:var(--font-mono);font-size:.8rem;
+    text-align:left;padding:.55rem .7rem;border-radius:6px;font-family:var(--font-mono);font-size:.8rem;
     color:var(--text-secondary);transition:background var(--t-fast),color var(--t-fast);
   }
   .console-command-btn:hover,.console-command-btn.active{background:var(--amber-soft);color:var(--amber);}
   .console-output-area{padding:1.25rem 1.4rem;font-family:var(--font-mono);font-size:.85rem;}
   .console-line{color:var(--text-secondary);line-height:1.7;margin-bottom:.3rem;}
   .console-line strong{color:var(--text-primary);}
-  .console-prompt-line{display:flex;a
-lign-items:center;gap:.5rem;color:var(--teal);margin-bottom:1rem;}
+  .console-prompt-line{display:flex;align-items:center;gap:.5rem;color:var(--teal);margin-bottom:1rem;}
   .console-input-row{display:flex;align-items:center;gap:.5rem;padding:.8rem 1.1rem;border-top:1px solid var(--border);}
   .console-input-row span{color:var(--teal);font-family:var(--font-mono);font-size:.85rem;}
   .console-input{flex:1;background:transparent;border:none;color:var(--text-primary);font-family:var(--font-mono);font-size:.85rem;}
   .console-input:focus{outline:none;}
   @media (max-width:700px){
     .console-body{grid-template-columns:1fr;}
-    .console-commands{border-rig
-ht:none;border-bottom:1px solid var(--border);flex-direction:row;flex-wrap:wrap;}
+    .console-commands{border-right:none;border-bottom:1px solid var(--border);flex-direction:row;flex-wrap:wrap;}
   }
 </style>
 
@@ -763,13 +712,11 @@ ht:none;border-bottom:1px solid var(--border);flex-direction:row;flex-wrap:wrap;
         </div>
         <div class="reveal">
           <p class="stack-group-title">Backend</p>
-          <div class="chip-row"><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">Microservices</span><span class="chip">JWT 
-Authentication</span><span class="chip">SSE</span><span class="chip">Flask</span></div>
+          <div class="chip-row"><span class="chip">Spring Boot</span><span class="chip">REST APIs</span><span class="chip">Microservices</span><span class="chip">JWT Authentication</span><span class="chip">SSE</span><span class="chip">Flask</span></div>
         </div>
         <div class="reveal">
           <p class="stack-group-title">AI / LLM</p>
-          <div class="chip-row"><span class="chip">RAG</span><span class="chip">MCP Server</span><span class="chip">Google ADK</span><span class="chip">AI Agents</span><span class="chip">Prompt Engineering</span><span class="chip">Tool Calling</span><span class="chip">Embedding Search</span><span class="chip">OCR</
-span></div>
+          <div class="chip-row"><span class="chip">RAG</span><span class="chip">MCP Server</span><span class="chip">Google ADK</span><span class="chip">AI Agents</span><span class="chip">Prompt Engineering</span><span class="chip">Tool Calling</span><span class="chip">Embedding Search</span><span class="chip">OCR</span></div>
         </div>
         <div class="reveal">
           <p class="stack-group-title">Frontend</p>
@@ -785,8 +732,7 @@ span></div>
         </div>
         <div class="reveal">
           <p class="stack-group-title">Messaging &amp; Architecture</p>
-          <div class="chip-row"><span class="chip">Apache Kafka</span><span class="chip">RabbitMQ</span><span class="chip">Event-Driven Architecture</span><span class="chip">Asynchronous Communication</span><span 
-class="chip">System Design</span></div>
+          <div class="chip-row"><span class="chip">Apache Kafka</span><span class="chip">RabbitMQ</span><span class="chip">Event-Driven Architecture</span><span class="chip">Asynchronous Communication</span><span class="chip">System Design</span></div>
         </div>
         <div class="reveal">
           <p class="stack-group-title">DevOps &amp; Testing</p>
@@ -810,29 +756,25 @@ class="chip">System Design</span></div>
         <div class="card project-card hoverable reveal" style="--i:0">
           <div>
             <p class="project-card-name">E-Ration Shop</p>
-            <div class="chip-row" style="margin-top:.6rem;"><span class="chip chip--sm">React</span><span class="chip 
-chip--sm">Java</span><span class="chip chip--sm">MongoDB</span></div>
+            <div class="chip-row" style="margin-top:.6rem;"><span class="chip chip--sm">React</span><span class="chip chip--sm">Java</span><span class="chip chip--sm">MongoDB</span></div>
           </div>
           <p class="project-card-desc">Independently built a full-stack ration booking platform end-to-end, covering product browsing, booking, and purchase workflows.</p>
           <p class="project-card-contribution">Designed and built the entire product solo, front to back.</p>
         </div>
         <div class="card project-card hoverable reveal" style="--i:1">
           <div>
-            <p class="project-card-name
-">Ezhuthetri — Tamil OCR &amp; Translation</p>
+            <p class="project-card-name">Ezhuthetri — Tamil OCR &amp; Translation</p>
             <div class="chip-row" style="margin-top:.6rem;"><span class="chip chip--sm">Python</span><span class="chip chip--sm">Flask</span><span class="chip chip--sm">ML Integration</span></div>
           </div>
           <p class="project-card-desc">Owned the UI and backend for a Flask application integrating Tamil OCR to digitize image text and enable translation.</p>
-          <p class="project-card-contribution">Owned the UI and backend for the OCR + translation pipeline.</
-p>
+          <p class="project-card-contribution">Owned the UI and backend for the OCR + translation pipeline.</p>
         </div>
         <div class="card project-card hoverable reveal" style="--i:2">
           <div>
             <p class="project-card-name">X-Ray Grid Removal</p>
             <div class="chip-row" style="margin-top:.6rem;"><span class="chip chip--sm">Python</span><span class="chip chip--sm">Flask</span><span class="chip chip--sm">ML Integration</span></div>
           </div>
-          <p class="project-card-desc">Owned the UI and backend for a Flask 
-application integrating an ML workflow to remove grid noise from X-ray images.</p>
+          <p class="project-card-desc">Owned the UI and backend for a Flask application integrating an ML workflow to remove grid noise from X-ray images.</p>
           <p class="project-card-contribution">Owned the UI and backend for the ML-driven image-cleanup workflow.</p>
         </div>
       </div>
@@ -842,8 +784,7 @@ application integrating an ML workflow to remove grid noise from X-ray images.</
   <section class="section" id="console" aria-labelledby="console-heading">
     <div class="container">
       <div class="section-head reveal">
-        <p class="section-eyebrow">07 
-— Try it</p>
+        <p class="section-eyebrow">07 — Try it</p>
         <h2 id="console-heading">Engineering console</h2>
         <p>A quick way to explore this page without scrolling. Click a command, or type your own.</p>
       </div>
@@ -857,8 +798,7 @@ application integrating an ML workflow to remove grid noise from X-ray images.</
             <button class="console-command-btn active" data-cmd="whoami">$ whoami</button>
             <button class="console-command-btn" data-cmd="skills">$ skills</button>
             <button class="console-command-btn" data-cmd="experience">$ experience</button>
-            <button class="console-command-btn" data-cmd="projects">$ projects</
-button>
+            <button class="console-command-btn" data-cmd="projects">$ projects</button>
             <button class="console-command-btn" data-cmd="ai-stack">$ ai-stack</button>
             <button class="console-command-btn" data-cmd="help">$ help</button>
           </div>
@@ -866,8 +806,7 @@ button>
             <div class="console-output-area" id="consoleOutput" aria-live="polite"></div>
             <div class="console-input-row">
               <span>$</span>
-              <input class="console-input" 
-id="consoleInput" type="text" placeholder="type a command…" autocomplete="off" spellcheck="false" aria-label="Console command input" />
+              <input class="console-input" id="consoleInput" type="text" placeholder="type a command…" autocomplete="off" spellcheck="false" aria-label="Console command input" />
             </div>
           </div>
         </div>
@@ -883,32 +822,28 @@ id="consoleInput" type="text" placeholder="type a command…" autocomplete="off"
   .journey-item:last-child{padding-bottom:0;}
   .journey-marker{position:absolute;left:-2.2rem;top:.3rem;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--teal);}
   .journey-date{font-family:var(--font-mono);font-size:.78rem;color:var(--text-tertiary);}
-  .journey-title{font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin:.3rem 0 
-.2rem;}
+  .journey-title{font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin:.3rem 0 .2rem;}
   .journey-org{color:var(--text-secondary);font-size:.9rem;}
 
   /* ============ Contact ============ */
   .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;}
   .contact-text{color:var(--text-secondary);font-size:1.0625rem;margin:.9rem 0 1.75rem;max-width:42ch;}
   .contact-links{display:flex;flex-direction:column;gap:.9rem;}
-  .contact-link{display:flex;align-items:center;gap:.7rem;font-size:.95rem;color:var(--text-primary);padding:.4rem 0;transition:color 
-var(--t-fast);}
+  .contact-link{display:flex;align-items:center;gap:.7rem;font-size:.95rem;color:var(--text-primary);padding:.4rem 0;transition:color var(--t-fast);}
   .contact-link:hover{color:var(--amber);}
   .contact-link svg{width:18px;height:18px;color:var(--text-tertiary);flex-shrink:0;}
   .form-group{margin-bottom:1.25rem;}
   .form-label{display:block;font-size:.82rem;color:var(--text-secondary);margin-bottom:.5rem;font-family:var(--font-mono);}
   .form-input,.form-textarea{
     width:100%;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius-sm);
-    padding:.85rem 1rem;color:var(--text-primary);font
--size:.95rem;transition:border-color var(--t-fast);
+    padding:.85rem 1rem;color:var(--text-primary);font-size:.95rem;transition:border-color var(--t-fast);
   }
   .form-input:focus,.form-textarea:focus{border-color:var(--teal);outline:none;}
   .form-textarea{resize:vertical;min-height:120px;}
   .form-error{color:var(--error);font-size:.78rem;margin-top:.4rem;display:none;}
   .form-group.invalid .form-error{display:block;}
   .form-group.invalid .form-input,.form-group.invalid .form-textarea{border-color:var(--error);}
-  .form-status{margin-top:1rem;font-size:.85rem;padding:.8rem 1rem;border-radius:var(--radius-sm
-);display:none;}
+  .form-status{margin-top:1rem;font-size:.85rem;padding:.8rem 1rem;border-radius:var(--radius-sm);display:none;}
   .form-status.show{display:block;}
   .form-status.success{background:rgba(143,209,158,.1);color:var(--success);border:1px solid rgba(143,209,158,.3);}
   @media (max-width:860px){ .contact-grid{grid-template-columns:1fr;gap:2.25rem;} }
@@ -924,8 +859,7 @@ var(--t-fast);}
   .footer-copyright{color:var(--text-tertiary);font-size:.8rem;width:100%;margin-top:1.5rem;border-top:1px solid var(--border-soft);padding-top:1.25rem;}
 </style>
 
-  <section class="section" 
-id="journey" aria-labelledby="journey-heading">
+  <section class="section" id="journey" aria-labelledby="journey-heading">
     <div class="container">
       <div class="section-head reveal">
         <p class="section-eyebrow">08 — Timeline</p>
@@ -935,8 +869,7 @@ id="journey" aria-labelledby="journey-heading">
         <div class="journey-item reveal">
           <span class="journey-marker"></span>
           <p class="journey-date">2021 — 2025</p>
-          <p class="journey-title">B.E. 
-Computer Science &amp; Engineering</p>
+          <p class="journey-title">B.E. Computer Science &amp; Engineering</p>
           <p class="journey-org">Bannari Amman Institute of Technology, Erode · CGPA 8.5 / 10</p>
         </div>
         <div class="journey-item reveal">
@@ -955,8 +888,7 @@ Computer Science &amp; Engineering</p>
     </div>
   </section>
 
-  <section class="section" 
-id="contact" aria-labelledby="contact-heading">
+  <section class="section" id="contact" aria-labelledby="contact-heading">
     <div class="container">
       <div class="contact-grid">
         <div class="reveal">
@@ -964,14 +896,12 @@ id="contact" aria-labelledby="contact-heading">
           <h2 id="contact-heading">Let's Build Something</h2>
           <p class="contact-text">Interested in building scalable software, AI-powered workflows, or modern full-stack applications?</p>
           <div class="contact-links">
-            <a class="contact-link" href="mailto:rgowthaman1612@gmail
-.com">
+            <a class="contact-link" href="mailto:rgowthaman1612@gmail.com">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
               rgowthaman1612@gmail.com
             </a>
             <a class="contact-link" href="https://www.linkedin.com/in/gowthaman-r-61178a228" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" 
-rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg>
               linkedin.com/in/gowthaman-r-61178a228
             </a>
             <a class="contact-link" href="https://github.com/RGowthaman1612" target="_blank" rel="noopener noreferrer">
@@ -989,8 +919,7 @@ rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg>
           </div>
           <div class="form-group" id="emailGroup">
             <label class="form-label" for="emailInput">Email</label>
-            <input class="form-input" 
-id="emailInput" name="email" type="email" required />
+            <input class="form-input" id="emailInput" name="email" type="email" required />
             <p class="form-error">Please enter a valid email address.</p>
           </div>
           <div class="form-group" id="messageGroup">
@@ -1009,8 +938,7 @@ id="emailInput" name="email" type="email" required />
 <footer class="footer">
   <div class="container footer-inner">
     <div>
-      <p class="footer-name">Gowthaman 
-R</p>
+      <p class="footer-name">Gowthaman R</p>
       <p class="footer-role">Full-Stack &amp; AI Engineer</p>
     </div>
     <div class="footer-links">
@@ -1018,8 +946,7 @@ R</p>
       <a href="https://www.linkedin.com/in/gowthaman-r-61178a228" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="mailto:rgowthaman1612@gmail.com">Email</a>
     </div>
-    <p class="footer-copyright">© 2026 Gowthaman R. All rights 
-reserved.</p>
+    <p class="footer-copyright">© 2026 Gowthaman R. All rights reserved.</p>
   </div>
 </footer>
 
@@ -1044,8 +971,7 @@ reserved.</p>
     navMobileMenu.classList.remove('open');
   }
   navToggle.addEventListener('click', function(){
-    var expanded = navToggle.get
-Attribute('aria-expanded') === 'true';
+    var expanded = navToggle.getAttribute('aria-expanded') === 'true';
     navToggle.setAttribute('aria-expanded', String(!expanded));
     navMobileMenu.classList.toggle('open');
   });
@@ -1087,8 +1013,7 @@ Attribute('aria-expanded') === 'true';
   }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
   document.querySelectorAll('.reveal').forEach(function(el){ revealObserver.observe(el); });
 
-  /* ---------- Animated counters 
----------- */
+  /* ---------- Animated counters ---------- */
   var countObserver = new IntersectionObserver(function(entries){
     entries.forEach(function(entry){
       if (!entry.isIntersecting) return;
@@ -1112,8 +1037,7 @@ Attribute('aria-expanded') === 'true';
   document.querySelectorAll('[data-count-to]').forEach(function(el){ countObserver.observe(el); });
 
   /* ---------- Flow diagram in-view pulse ---------- */
-  var flowObserver = new Interse
-ctionObserver(function(entries){
+  var flowObserver = new IntersectionObserver(function(entries){
     entries.forEach(function(entry){
       if (entry.isIntersecting) entry.target.classList.add('in-view');
     });
@@ -1123,8 +1047,7 @@ ctionObserver(function(entries){
   /* ---------- Timeline expand / collapse ---------- */
   document.querySelectorAll('.timeline-toggle').forEach(function(btn){
     btn.addEventListener('click', function(){
-      var targetId = 
-btn.getAttribute('data-toggle');
+      var targetId = btn.getAttribute('data-toggle');
       var target = document.getElementById(targetId);
       var isOpen = target.classList.contains('open');
       if (isOpen){
@@ -1145,8 +1068,7 @@ btn.getAttribute('data-toggle');
   var heroTyped = document.getElementById('heroTyped');
   var heroScript = [
     { p: 'hp', t: '$ whoami' },
-    { p: 'ha', t: '> Gowthaman R — 
-Full-Stack & AI Engineer' },
+    { p: 'ha', t: '> Gowthaman R — Full-Stack & AI Engineer' },
     { p: 'ha', t: '> Backend · React · RAG · MCP agents' },
     { p: 'hp', t: '$ status' },
     { p: 'ha', t: '> Building at Responsive, open to new ideas' }
@@ -1221,8 +1143,7 @@ Full-Stack & AI Engineer' },
       'Natural-language UI Navigation'
     ],
     help: [
-      'Available commands: whoami, 
-skills, experience, projects, ai-stack, help'
+      'Available commands: whoami, skills, experience, projects, ai-stack, help'
     ]
   };
 
@@ -1234,16 +1155,14 @@ skills, experience, projects, ai-stack, help'
     var lines = consoleData[cmd];
     if (!lines){
       consoleOutput.innerHTML =
-        '<div class="console-prompt-line">$ ' + 
-cmd + '</div>' +
+        '<div class="console-prompt-line">$ ' + cmd + '</div>' +
         '<p class="console-line">command not found: ' + cmd + '. Try: whoami, skills, experience, projects, ai-stack, help</p>';
       return;
     }
     var html = '<div class="console-prompt-line">$ ' + cmd + '</div>';
     lines.forEach(function(l){ html += '<p class="console-line">' + l + '</p>'; });
     consoleOutput.innerHTML = html;
-    consoleBtns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-cmd') === 
-cmd); });
+    consoleBtns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-cmd') === cmd); });
   }
 
   consoleBtns.forEach(function(btn){
@@ -1279,8 +1198,7 @@ cmd); });
     var messageValid = message.length >= 10;
 
     setInvalid('nameGroup', !nameValid);
-    setInvalid('emailGroup', !
-emailValid);
+    setInvalid('emailGroup', !emailValid);
     setInvalid('messageGroup', !messageValid);
 
     if (!nameValid || !emailValid || !messageValid){
