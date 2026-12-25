@@ -121,6 +121,9 @@ function IntroLoader() {
 }
 function App() {
   useReveal();
+  const [copyStatus, setCopyStatus] = useState("idle");
+  const copyTimer = React.useRef(null);
+  useEffect(() => () => window.clearTimeout(copyTimer.current), []);
   const [consoleInput,setConsoleInput] = useState("");
   const [consoleLines,setConsoleLines] = useState(["Responsive node — portfolio console v2.0","Type 'help' or click a command to explore."]);
   const commands = {
@@ -140,8 +143,15 @@ function App() {
     setConsoleInput("");
   };
   const copyEmail = async () => {
-    try { await navigator.clipboard.writeText("rgowthaman1612@gmail.com"); setConsoleLines(lines => [...lines,"Email address copied to clipboard."]); }
-    catch { window.location.href = "mailto:rgowthaman1612@gmail.com"; }
+    window.clearTimeout(copyTimer.current);
+    try {
+      await navigator.clipboard.writeText("rgowthaman1612@gmail.com");
+      setCopyStatus("copied");
+      setConsoleLines(lines => [...lines,"Email address copied to clipboard."]);
+    } catch {
+      setCopyStatus("error");
+    }
+    copyTimer.current = window.setTimeout(() => setCopyStatus("idle"), 5000);
   };
   return <>
     <div className="grid-noise" aria-hidden="true"></div>
@@ -265,7 +275,7 @@ function App() {
         <Eyebrow>09 — OPEN CHANNEL</Eyebrow>
         <h2>LET'S BUILD<br/><em>SOMETHING.</em></h2>
         <p>Interested in building scalable software, AI-powered workflows, or modern full-stack applications?</p>
-        <div className="email-row"><a href="mailto:rgowthaman1612@gmail.com">rgowthaman1612@gmail.com</a><button className="button ghost" onClick={copyEmail}>▢ Copy</button></div>
+        <div className="email-row"><a href="mailto:rgowthaman1612@gmail.com">rgowthaman1612@gmail.com</a><button className="button ghost" onClick={copyEmail} aria-live="polite">{copyStatus === "copied" ? "✓ Copied" : copyStatus === "error" ? "Copy failed" : "▢ Copy"}</button></div>
         <div className="contact-grid">
           <a className="contact-card" href="https://www.linkedin.com/in/gowthaman-r-61178a228" target="_blank" rel="noreferrer"><span>in</span><b>LinkedIn</b><small>linkedin.com/in/gowthaman-r-61178a228</small><i>↗</i></a>
           <a className="contact-card" href="https://github.com/RGowthaman1612" target="_blank" rel="noreferrer"><span>⌘</span><b>GitHub</b><small>github.com/RGowthaman1612</small><i>↗</i></a>
